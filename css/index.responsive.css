@@ -1,0 +1,469 @@
+@media (max-width: 1300px) {
+
+    .container {
+        width: 90%;
+    }
+
+    /* *media queiry for Navegation bar */
+
+    nav .container .logo {
+        width: 20%;
+    }
+
+    nav .links button {
+        width: 50px;
+        height: 40px;
+        background-color: transparent;
+        border: 2px solid var(--main-color);
+        border-radius: 5px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+
+    nav .links button span {
+        height: 3px;
+        width: 60%;
+        background-color: var(--main-color);
+    }
+
+    nav .links ul {
+        background-color: var(--second-color);
+        overflow: hidden;
+        position: fixed;
+        top: 88px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 90%;
+        height: 0px;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        transition-duration: 1s;
+    }
+
+    nav .links button:focus+ul {
+        height: 247px;
+        padding: 20px;
+    }
+
+    nav .links ul li:not(:last-child) {
+        margin-bottom: 20px;
+        margin-right: 0;
+    }
+
+
+
+    /* *media queiry for Header */
+    header .container .content h1 {
+        font-size: 40px;
+    }
+
+    header .container .content h4 {
+        font-size: 22px;
+    }
+
+    header .container .content p {
+        font-size: 15px;
+    }
+
+
+    /* *global section */
+    section {
+        padding-block: 40px;
+    }
+
+
+    /* *media queiry for section About*/
+    #About .container .content>[class*="part"] {
+        flex-basis: 100%;
+    }
+
+    /* *part1 */
+    #About .container .content .part1 {
+        margin-bottom: 60px;
+    }
+
+    #About .container .content .part1 .frame {
+        width: 280px;
+        margin: auto;
+    }
+
+    /* *part2 */
+    #About .container .content .part2 .skiles .col {
+        flex-basis: 100%;
+    }
+
+    #About .container .content .part2 .skiles .col .info {
+        margin-bottom: 10px;
+    }
+
+    #About .container .content .part2 .buttons button {
+        font-size: 12px;
+        padding: 10px 15px;
+    }
+
+    /* *global title */
+    .info .title {
+        margin-bottom: 35px;
+    }
+
+    .info .title h2 {
+        font-size: 30px;
+    }
+
+    /* *media queiry for section Services */
+    #services .container .content .col {
+        flex-basis: 100%;
+    }
+
+    #services .container .content .col .item {
+        max-width: 280px;
+        margin: auto;
+    }
+
+    #services .container .content .col:not(:last-child) .item {
+        margin-bottom: 30px;
+    }
+
+    /* *media queiry for section portfolio */
+    #portfolio .content .col {
+        flex-basis: 100%;
+    }
+
+    #portfolio .content .col .item {
+        max-width: 280px;
+        margin: auto;
+    }
+
+    #portfolio .content .col:not(:last-child) .item {
+        margin-bottom: 30px;
+    }
+
+    /* **media queiry for section Blog */
+    #Blog .blogs .item {
+        flex-basis: 100%;
+    }
+
+    #Blog .blogs .item .info {
+        max-width: 280px;
+        margin: auto;
+    }
+
+    #Blog .blogs .item:not(:last-child) .info {
+        margin-bottom: 30px;
+    }
+
+    /* *media queiry for section contact us*/
+
+    #Contact .forms form {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    #Contact .forms form div.name,
+    #Contact .forms form div.email {
+        flex-basis: 100%;
+    }
+
+    #Contact .forms form .col .item.name {
+        margin-right: 0;
+    }
+
+    #Contact .forms form button {
+        width: 100%;
+    }
+
+    /* *footer */
+    footer {
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+
+
+    /* *media queiry for Navegation bar */
+    nav .container .logo {
+        width: 15%;
+    }
+
+    /* *media queiry for Header */
+    header .container .content h1 {
+        font-size: 50px;
+    }
+
+    header .container .content h4 {
+        font-size: 25px;
+    }
+
+    header .container .content p {
+        font-size: 18px;
+    }
+
+    /* *About part2 */
+    #About .container .content .part2 .skiles .col {
+        flex-basis: 50%;
+    }
+
+    #About .container .content .part2 .skiles .col .info h4 {
+        font-size: 14px;
+    }
+
+    #About .container .content .part2 .skiles .col .info p {
+        font-size: 14px;
+    }
+
+    /* *footer */
+    footer {
+        font-size: 16px;
+        padding: 15px 0;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+
+    /* *media queiry for Navegation bar */
+    nav .container .logo {
+        width: 12%;
+    }
+
+    nav .links ul {
+        top: 95px;
+    }
+
+
+    /* *media queiry for Header */
+    header .container .content h1 {
+        font-size: 65px;
+    }
+
+    header .container .content h4 {
+        font-size: 30px;
+    }
+
+    header .container .content p {
+        font-size: 21px;
+    }
+
+    /* *About part2 */
+    #About .container .content .part2 .skiles .col .info h4 {
+        font-size: 16px;
+    }
+
+    #About .container .content .part2 .skiles .col .info p {
+        font-size: 16px;
+    }
+
+    /* *global title for section */
+    .info .title h2 {
+        font-size: 40px;
+    }
+
+    /* *media queiry for section Services */
+    #services .container .content .col {
+        flex-basis: 50%;
+    }
+
+    #services .container .content .col .item {
+        width: auto;
+        margin: auto;
+    }
+
+    /* *media queiry for section portfolio */
+    #portfolio .content .col {
+        flex-basis: 50%;
+    }
+
+    #portfolio .content .col .item {
+        width: auto;
+        margin: auto;
+    }
+
+    /* *media queiry for section Blog */
+    #Blog .blogs .item {
+        flex-basis: 50%;
+    }
+
+    #Blog .blogs .item .info {
+        width: auto;
+        margin: auto;
+    }
+
+    #Blog .blogs .item .info .body h3 {
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+
+    /* *media queiry for Navegation bar */
+    nav .container .logo {
+        width: 10%;
+    }
+
+    nav .links ul {
+        top: 103px;
+        width: 70%;
+    }
+
+    /* *media queiry for Header */
+    header .container .content h1 {
+        font-size: 70px;
+    }
+
+    header .container .content h4 {
+        font-size: 32px;
+    }
+
+    header .container .content p {
+        font-size: 22px;
+    }
+
+    /* *About part2 */
+    #About .container .content>[class*="part"] {
+        flex-basis: 50%;
+    }
+
+    #About .container .content .part2 p {
+        font-size: 14px;
+        line-height: 25px;
+    }
+
+    #About .container .content .part2 .skiles .col:not(:last-child, :nth-of-type(5)) .info {
+        margin-bottom: 15px;
+    }
+
+    #About .container .content .part2 .skiles .col .info h4 {
+        font-size: 12px;
+    }
+
+    #About .container .content .part2 .skiles .col .info p {
+        font-size: 12px;
+    }
+
+    /* *media queiry for section Services */
+    #services .container .content .col .item {
+        width: 280px;
+        margin: auto;
+    }
+
+
+    /* *media queiry for section portfolio */
+    #portfolio .content .col .item {
+        width: 280px;
+        margin: auto;
+    }
+
+
+    /* *media queiry for section Blog */
+    #Blog .blogs .item .info {
+        width: 280px;
+        margin: auto;
+    }
+
+    /* *media queiry for section contact */
+    #Contact .forms form {
+        width: 70%;
+        max-width: initial;
+    }
+
+    #Contact .forms form div.name,
+    #Contact .forms form div.email {
+        flex-basis: 50%;
+    }
+
+    #Contact .forms form .col .item.name {
+        margin-right: 10px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+
+    /* *media queiry for Navegation bar */
+    nav .container .logo {
+        width: 8%;
+    }
+
+    nav .links ul {
+        top: 102px;
+        width: 70%;
+    }
+
+    /* *media queiry for Header */
+    header .container .content h1 {
+        font-size: 75px;
+    }
+
+    header .container .content h4 {
+        font-size: 29px;
+    }
+
+    header .container .content p {
+        font-size: 21px;
+    }
+
+    /* *About part2 */
+    #About .container .content .part2 .skiles .col .info h4 {
+        font-size: 15px;
+    }
+
+    #About .container .content .part2 .skiles .col .info p {
+        font-size: 15px;
+    }
+
+    /* *media queiry for section Services */
+    #services .container .content .col {
+        flex-basis: 25%;
+    }
+
+    #services .container .content .col .item {
+        width: auto;
+        margin: 10px;
+        padding: 15px 10px;
+    }
+
+    /* *media queiry for section portfolio */
+    #portfolio .content .col {
+        flex-basis: calc(100% / 3);
+    }
+
+    /* *media queiry for section Blog */
+    #Blog .blogs .item {
+        flex-basis: calc(100% / 3);
+    }
+
+    #Blog .blogs .item:not(:last-child) .info {
+        margin-bottom: 0px;
+    }
+
+    /* *media queiry for section contact */
+    #Contact .forms form {
+        width: 60%;
+    }
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {
+
+    /* *media queiry for Navegation bar */
+    nav .links ul {
+        top: 116px;
+        width: 70%;
+    }
+
+    /* *media queiry for Header */
+    header .container .content h1 {
+        font-size: 80px;
+    }
+
+    header .container .content h4 {
+        font-size: 30px;
+    }
+
+    header .container .content p {
+        font-size: 22px;
+    }
+}
